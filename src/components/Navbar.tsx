@@ -28,7 +28,7 @@ export default function Navbar() {
           <Link to="/" className="flex items-center gap-3 group">
             <div className="w-12 h-12 bg-white rounded-full flex items-center justify-center flex-shrink-0 shadow-lg overflow-hidden border-2 border-iqra-gold group-hover:scale-110 transition-transform">
               <img 
-                src={config.logo_url || "https://i.pinimg.com/1200x/ac/2a/6e/ac2a6e5b57e6831dc47d7d50d0a95894.jpg"} 
+                src={config.logo_url || "/logo.png"} 
                 alt={`Logo ${config.site_name}`} 
                 className="w-full h-full object-contain"
                 referrerPolicy="no-referrer"

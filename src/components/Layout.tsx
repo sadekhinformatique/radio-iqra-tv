@@ -19,7 +19,7 @@ export default function Layout() {
             <div className="flex items-center gap-3 mb-6">
               <div className="w-14 h-14 bg-white rounded-full shadow-md overflow-hidden border-2 border-iqra-gold p-0.5">
                 <img 
-                  src={config.logo_url || "https://i.pinimg.com/1200x/ac/2a/6e/ac2a6e5b57e6831dc47d7d50d0a95894.jpg"} 
+                  src={config.logo_url || "/logo.png"} 
                   alt={`Logo ${config.site_name}`} 
                   className="w-full h-full object-contain rounded-full"
                   referrerPolicy="no-referrer"
